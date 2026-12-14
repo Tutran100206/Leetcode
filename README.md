@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Tutran100206/Leetcode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Tutran100206/Leetcode/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/Tutran100206/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Tutran100206/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## String
 |  |
 | ------- |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Tutran100206/Leetcode/tree/master/0049-group-anagrams) |
 | [0344-reverse-string](https://github.com/Tutran100206/Leetcode/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/Tutran100206/Leetcode/tree/master/0709-to-lower-case) |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Tutran100206/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Trie
 |  |
 | ------- |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Tutran100206/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Tutran100206/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Quickselect
 |  |
 | ------- |
