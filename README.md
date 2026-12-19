@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Tutran100206/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/Tutran100206/Leetcode/tree/master/0049-group-anagrams) |
 | [0344-reverse-string](https://github.com/Tutran100206/Leetcode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Tutran100206/Leetcode/tree/master/0392-is-subsequence) |
 | [0709-to-lower-case](https://github.com/Tutran100206/Leetcode/tree/master/0709-to-lower-case) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Tutran100206/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Trie
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Tutran100206/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tutran100206/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/Tutran100206/Leetcode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Tutran100206/Leetcode/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Tutran100206/Leetcode/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tutran100206/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2460-apply-operations-to-an-array](https://github.com/Tutran100206/Leetcode/tree/master/2460-apply-operations-to-an-array) |
@@ -121,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tutran100206/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Tutran100206/Leetcode/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
