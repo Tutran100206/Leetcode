@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Tutran100206/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1046-last-stone-weight](https://github.com/Tutran100206/Leetcode/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tutran100206/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1901-find-a-peak-element-ii](https://github.com/Tutran100206/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/Tutran100206/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2460-apply-operations-to-an-array](https://github.com/Tutran100206/Leetcode/tree/master/2460-apply-operations-to-an-array) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Tutran100206/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Tutran100206/Leetcode/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tutran100206/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0367-valid-perfect-square](https://github.com/Tutran100206/Leetcode/tree/master/0367-valid-perfect-square) |
+| [1901-find-a-peak-element-ii](https://github.com/Tutran100206/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -127,4 +129,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/Tutran100206/Leetcode/tree/master/0392-is-subsequence) |
+## Matrix
+|  |
+| ------- |
+| [1901-find-a-peak-element-ii](https://github.com/Tutran100206/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 <!---LeetCode Topics End-->
